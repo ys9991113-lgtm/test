@@ -1,0 +1,115 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-1218a46f495065632076.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ConsoleApplication_CMake",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ConsoleApplication_CMake::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ConsoleApplication_CMake-Debug-3ea004e494286fbc8755.json",
+					"name" : "ConsoleApplication_CMake",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ConsoleApplication_CMake_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ConsoleApplication_CMake_autogen-Debug-033f55bfd04cd5097c7c.json",
+					"name" : "ConsoleApplication_CMake_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ConsoleApplication_CMake_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ConsoleApplication_CMake_autogen_timestamp_deps-Debug-7408cb11ef1764a083dc.json",
+					"name" : "ConsoleApplication_CMake_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ConsoleApplication_CMake_lrelease::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ConsoleApplication_CMake_lrelease-Debug-e636235bfd3b41a8ac1a.json",
+					"name" : "ConsoleApplication_CMake_lrelease",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ConsoleApplication_CMake_lupdate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ConsoleApplication_CMake_lupdate-Debug-4e4a09f97c395e4f6f3d.json",
+					"name" : "ConsoleApplication_CMake_lupdate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "release_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-release_translations-Debug-edee86764485604c07ec.json",
+					"name" : "release_translations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "update_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-update_translations-Debug-4bd65115a17e367d87a9.json",
+					"name" : "update_translations",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug",
+		"source" : "C:/QTSource/ConsoleApplication_CMake"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

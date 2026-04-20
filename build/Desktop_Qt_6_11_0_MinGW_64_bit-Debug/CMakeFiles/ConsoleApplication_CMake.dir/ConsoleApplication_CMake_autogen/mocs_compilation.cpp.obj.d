@@ -1,0 +1,2 @@
+CMakeFiles/ConsoleApplication_CMake.dir/ConsoleApplication_CMake_autogen/mocs_compilation.cpp.obj: \
+ C:\QTSource\ConsoleApplication_CMake\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\ConsoleApplication_CMake_autogen\mocs_compilation.cpp

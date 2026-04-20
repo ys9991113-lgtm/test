@@ -1,0 +1,11 @@
+set(lupdate_project_file "C:/QTSource/ConsoleApplication_CMake/CMakeLists.txt")
+set(lupdate_translations "C:/QTSource/ConsoleApplication_CMake/ConsoleApplication_CMake_ko_KR.ts")
+set(lupdate_include_paths "")
+set(lupdate_sources "")
+set(lupdate_subproject_count 1)
+
+set(lupdate_subproject1_source_dir "C:/QTSource/ConsoleApplication_CMake")
+set(lupdate_subproject1_include_paths "C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/ConsoleApplication_CMake_autogen/include;C:/Qt/6.11.0/mingw_64/include/QtCore;C:/Qt/6.11.0/mingw_64/include;C:/Qt/6.11.0/mingw_64/mkspecs/win32-g++;C:/Qt/6.11.0/mingw_64/include")
+set(lupdate_subproject1_sources "C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/ConsoleApplication_CMake_autogen/mocs_compilation.cpp;main.cpp;C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/ConsoleApplication_CMake_translations.qrc;C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/ConsoleApplication_CMake_ko_KR.qm;C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/qrc_ConsoleApplication_CMake_translations.cpp;C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/ConsoleApplication_CMake_autogen/timestamp;C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/ConsoleApplication_CMake_ko_KR.qm.rule;C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/qrc_ConsoleApplication_CMake_translations.cpp.rule;C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/ConsoleApplication_CMake_autogen/timestamp.rule")
+set(lupdate_subproject1_excluded "")
+set(lupdate_subproject1_autogen_dir "C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/ConsoleApplication_CMake_autogen")

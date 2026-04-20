@@ -1,0 +1,2 @@
+CMakeFiles/ConsoleApplication_CMake.dir/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/qrc_ConsoleApplication_CMake_translations.cpp.obj: \
+ C:\QTSource\ConsoleApplication_CMake\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\.qt\rcc\qrc_ConsoleApplication_CMake_translations.cpp

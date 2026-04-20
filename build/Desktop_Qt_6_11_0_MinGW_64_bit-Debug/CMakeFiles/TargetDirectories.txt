@@ -1,0 +1,13 @@
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/ConsoleApplication_CMake.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/ConsoleApplication_CMake_lupdate.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/update_translations.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/ConsoleApplication_CMake_lrelease.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/release_translations.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/install.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/ConsoleApplication_CMake_autogen_timestamp_deps.dir
+C:/QTSource/ConsoleApplication_CMake/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/ConsoleApplication_CMake_autogen.dir
